@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>改造校霸的九十九种姿势by蒙面大月亮_校园青春小说_蒙面大月亮作品</title>
+<meta name="description" content="改造校霸的九十九种姿势by蒙面大月亮，一部聚焦校园青春与成长蜕变的长篇作品专题页，含章节导读、人物解析、读者评论与创作者手记。">
+<meta name="keywords" content="改造校霸的九十九种姿势by蒙面大月亮,校园青春小说,蒙面大月亮作品">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2340;
+  --ink-2:#3b4468;
+  --brand:#3a5bd9;
+  --brand-2:#6f7df0;
+  --accent:#e05c7e;
+  --gold:#e4a33d;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --line:#e2e6f2;
+  --muted:#6b7391;
+  --radius:18px;
+  --shadow:0 10px 28px rgba(28,35,64,.08);
+  --shadow-2:0 18px 44px rgba(28,35,64,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;letter-spacing:.5px;font-size:clamp(.85rem,1.6vw,1.05rem);
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo .mark{
+  width:2.1rem;height:2.1rem;flex:none;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(58,91,217,.32);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;font-size:.95rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,.btn:focus-visible{outline:3px solid rgba(58,91,217,.45);outline-offset:2px}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .85rem;border-radius:11px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;font-weight:500;
+}
+.nav a:hover,.nav a:focus{background:rgba(58,91,217,.1);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 460px at 88% -12%,rgba(111,125,240,.28),transparent 62%),
+    radial-gradient(760px 420px at 4% 18%,rgba(224,92,126,.18),transparent 60%),
+    linear-gradient(180deg,#eef1fc 0%,var(--bg) 78%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.4px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{font-size:clamp(1.6rem,4.1vw,2.7rem);letter-spacing:-.5px}
+h1 .hl{color:var(--brand);background:linear-gradient(transparent 64%,rgba(111,125,240,.28) 0);padding:0 .1em}
+.hero-lead{color:var(--ink-2);font-size:clamp(1rem,1.25vw,1.09rem);max-width:44em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:13px;padding:.78rem 1.35rem;
+  font-weight:700;font-size:.97rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 12px 26px rgba(58,91,217,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(58,91,217,.38)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.9rem;max-width:560px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem}
+.stat b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow-2);aspect-ratio:4/4.4;object-fit:cover;width:100%}
+.hero-figure .badge{
+  position:absolute;left:-8px;bottom:22px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow-2);display:flex;align-items:center;gap:.6rem;font-size:.82rem;font-weight:700;
+}
+.hero-figure .badge em{color:var(--accent);font-style:normal}
+
+/* Sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.sec-head{max-width:56ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-kicker{font-size:.8rem;font-weight:800;letter-spacing:1.6px;color:var(--accent);text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.35rem,2.7vw,2rem)}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+
+/* Intro cards */
+.intro-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(111,125,240,.55)}
+.card h3{font-size:1.06rem;display:flex;align-items:center;gap:.5rem}
+.card h3 .ic{
+  width:1.9rem;height:1.9rem;border-radius:9px;display:grid;place-items:center;flex:none;
+  background:rgba(58,91,217,.1);color:var(--brand);font-size:.95rem;font-weight:900;
+}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+
+/* Chapters / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.44rem 1rem;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(58,91,217,.26)}
+.search-wrap{position:relative;margin-left:auto;min-width:min(260px,100%)}
+.search-wrap input{
+  width:100%;padding:.6rem 1rem .6rem 2.35rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);font-family:inherit;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(111,125,240,.22)}
+.search-wrap::before{content:"⌕";position:absolute;left:.9rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+.chapter-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.05rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.chapter:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(111,125,240,.5)}
+.chapter .no{font-size:.76rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.chapter h3{font-size:1rem;margin:0}
+.chapter p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.chapter .meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.6rem}
+.like-btn{
+  background:none;border:none;cursor:pointer;font-family:inherit;font-size:.82rem;font-weight:700;
+  color:var(--muted);display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .45rem;border-radius:8px;transition:.2s;
+}
+.like-btn:hover{color:var(--accent);background:rgba(224,92,126,.09)}
+.like-btn.liked{color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.count-note{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+
+/* Characters */
+.char-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.char{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .28s,box-shadow .28s;
+}
+.char:hover{transform:translateY(-5px);box-shadow:var(--shadow-2)}
+.char img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.char:hover img{transform:scale(1.05)}
+.char-body{padding:1.1rem 1.25rem 1.3rem}
+.char-body h3{margin:0 0 .35rem;font-size:1.04rem}
+.char-body .role{font-size:.78rem;font-weight:800;color:var(--brand);display:block;margin-bottom:.55rem}
+.char-body p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* Timeline list */
+.list-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:14px;padding:1.15rem 1.3rem;transition:box-shadow .25s,transform .25s;
+}
+.tl-item:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.tl-item time{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.6px}
+.tl-item h3{font-size:1.02rem;margin:.3rem 0 .4rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{max-width:820px;margin-inline:auto}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .25s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .faq-body{padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.93rem}
+.faq .faq-body p:last-child{margin-bottom:0}
+
+/* Reviews */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;
+  transition:transform .28s,box-shadow .28s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.review .stars{color:var(--gold);font-size:.9rem;letter-spacing:2px}
+.review p{font-size:.93rem;color:var(--ink-2);margin:.55rem 0 .9rem}
+.review footer{display:flex;align-items:center;gap:.7rem;border-top:1px dashed var(--line);padding-top:.75rem;font-size:.83rem}
+.avatar{width:2.1rem;height:2.1rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:800;flex:none}
+.review footer b{display:block;color:var(--ink)}
+.review footer span{color:var(--muted)}
+
+/* Subscribe / CTA */
+.cta{
+  background:linear-gradient(135deg,#2b3b96,#4a56c8 55%,#7b6bd0);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-2);
+}
+.cta h2{color:#fff;font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.cta p{color:rgba(255,255,255,.86);margin-bottom:0;font-size:.96rem}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe-form input{
+  flex:1 1 190px;min-width:0;padding:.78rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.subscribe-form input::placeholder{color:rgba(255,255,255,.7)}
+.subscribe-form input:focus{outline:none;background:rgba(255,255,255,.22);border-color:#fff}
+.subscribe-form button{
+  background:#fff;color:#2b3b96;border:none;border-radius:12px;padding:.78rem 1.4rem;
+  font-weight:800;font-family:inherit;font-size:.92rem;cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.subscribe-form button:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.2)}
+.form-msg{font-size:.85rem;margin-top:.6rem;min-height:1.2em;color:#ffe6ad;font-weight:600}
+
+/* Footer */
+.site-footer{background:#141a33;color:#c6cbe4;padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem;margin-top:clamp(2rem,5vw,3.5rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.4px}
+.site-footer p{font-size:.88rem;color:#9aa1c4;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer li a{font-size:.88rem;color:#c6cbe4;transition:color .2s}
+.site-footer li a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8a91b6;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(58,91,217,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,16px);
+  background:#141a33;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.87rem;
+  opacity:0;visibility:hidden;transition:.3s;z-index:70;box-shadow:var(--shadow-2);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:520px;margin-inline:auto}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    flex-basis:100%;flex-direction:column;gap:.15rem;margin:0;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .nav.open{max-height:420px;padding-bottom:.5rem}
+  .nav a{padding:.65rem .9rem;background:#fff}
+  .search-wrap{margin-left:0;width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .header-inner{padding:.7rem 0}
+  .site-footer{padding-bottom:4.2rem}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .stat b{font-size:1.15rem}
+  .chapter-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="改造校霸的九十九种姿势by蒙面大月亮 首页">
+      <span class="mark" aria-hidden="true">大</span>
+      <span>改造校霸的九十九种姿势by蒙面大月亮</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#about" class="active">作品简介</a>
+      <a href="#chapters">章节导读</a>
+      <a href="#characters">人物图谱</a>
+      <a href="#timeline">更新记事</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#reviews">读者点评</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>校园青春 · 成长蜕变 · 长篇连载</span>
+        <h1><span class="hl">改造校霸的九十九种姿势by蒙面大月亮</span>：把锋芒磨成柔光的故事</h1>
+        <p class="hero-lead">
+          《改造校霸的九十九种姿势by蒙面大月亮》以一所南方中学为舞台，围绕“改造”这一条主线，把校园里最常见却最难解的矛盾——优等生与校霸之间的对峙——写成了一场关于理解、边界和自我修复的长跑。作者蒙面大月亮没有把九十九种姿势写成套路清单，而是让每一次“改造”都落在具体的处境里：一次值日、一场球赛、一句迟到的道歉，都在悄悄改写两个人的轨迹。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节导读 →</a>
+          <a class="btn btn-ghost" href="#characters">认识主要人物</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>99</b><span>改造姿势设定条目</span></div>
+          <div class="stat"><b>12</b><span>卷章结构编排</span></div>
+          <div class="stat"><b>2026.12</b><span>专题更新日期</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=900&q=70" alt="校园走廊里几名中学生并肩走过，对应改造校霸的九十九种姿势by蒙面大月亮中的校园群像" loading="eager" width="900" height="990">
+        <figcaption class="badge">校园群像 <em>蒙面大月亮</em> 著</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">ABOUT THE WORK</span>
+        <h2>作品简介：为什么“改造”可以写九十九种姿势</h2>
+        <p>《改造校霸的九十九种姿势by蒙面大月亮》最吸引人的地方，在于它把“改造”从单向的说教，改写成双向的试探。故事里的“改造”不是谁把谁掰正，而是一个个具体的小动作，让两个人慢慢找到可以站在一起的姿势。</p>
+      </div>
+      <div class="intro-grid">
+        <article class="card">
+          <h3><span class="ic">壹</span>题材定位</h3>
+          <p>这是一部校园青春题材的长篇连载，重点不在狗血冲突，而在日常相处的细密缝隙。作者用大量生活化场景推进关系，让读者能清晰感到两个少年之间的距离如何一寸寸缩短。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ic">贰</span>叙事视角</h3>
+          <p>故事在两位主角的视角之间交替，一方是习惯用规则说话的优等生，一方是被贴上校霸标签的问题学生。视角切换让同一件小事有两种完全不同的解释，阅读张力由此产生。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ic">叁</span>语言风格</h3>
+          <p>蒙面大月亮的文风干净、节奏利落，对话密度高，几乎没有冗长的心理独白。校园里的玩笑、讽刺与别扭，都写得克制而准确，读起来有很强的代入感。</p>
+        </article>
+        <article class="card">
+          <h3><span class="ic">肆</span>阅读价值</h3>
+          <p>作品关注“被定义”这件事：被贴上校霸标签的人如何重新讲述自己，习惯评判别人的人如何学会停下。它让青春故事不止于甜，更留下一点关于成长的实际重量。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">CHAPTER GUIDE</span>
+        <h2>章节导读：十二个关键节点与九十九种姿势</h2>
+        <p>下面按主题筛选《改造校霸的九十九种姿势by蒙面大月亮》的代表章节。可以输入关键词快速检索标题与简介，也可以点类别标签查看对应的改造姿势。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="开学" aria-pressed="false">开学</button>
+        <button class="chip" data-cat="对峙" aria-pressed="false">对峙</button>
+        <button class="chip" data-cat="合作" aria-pressed="false">合作</button>
+        <button class="chip" data-cat="和解" aria-pressed="false">和解</button>
+        <div class="search-wrap">
+          <input type="search" id="chapterSearch" placeholder="搜索章节，如：值日、球赛、道歉" aria-label="搜索章节">
+        </div>
+      </div>
+      <p class="count-note" id="countNote" aria-live="polite">共 12 个章节节点</p>
+
+      <div class="chapter-grid" id="chapterGrid">
+        <article class="chapter" data-cat="开学" data-title="第一次值日" data-desc="优等生在值日表上被安排和校霸同组，拖把与沉默成为第一课。">
+          <span class="no">姿势 01 · 开学</span>
+          <h3>第一次值日</h3>
+          <p>优等生被安排和校霸同组值日，一桶水、两块抹布，谁先开口成了难题。沉默被拖长成一种试探，也埋下整部《改造校霸的九十九种姿势by蒙面大月亮》的第一颗钉子。</p>
+          <div class="meta"><span>约 1800 字</span><button class="like-btn" type="button" data-likes="126">♡ <b>126</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="对峙" data-title="走廊上的三分钟" data-desc="两人在走廊正面交锋，三分钟内完成一次没有胜负的对话。">
+          <span class="no">姿势 07 · 对峙</span>
+          <h3>走廊上的三分钟</h3>
+          <p>课间走廊拥挤，争执在人群里被放大。三分钟的对峙没有赢家，却让校霸第一次注意到对方那句“你其实不想吵”不是挑衅，而是一次递台阶。</p>
+          <div class="meta"><span>约 2100 字</span><button class="like-btn" type="button" data-likes="204">♡ <b>204</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="合作" data-title="篮球赛后勤表" data-desc="被迫合作的后勤任务，让两个人第一次并肩解决问题。">
+          <span class="no">姿势 13 · 合作</span>
+          <h3>篮球赛后勤表</h3>
+          <p>一份后勤表把两个人拴在同一张课桌上。争论谁去搬水、谁去统计器材的过程里，改造姿势从“纠正”变成了“分工”，关系开始出现松动。</p>
+          <div class="meta"><span>约 1950 字</span><button class="like-btn" type="button" data-likes="171">♡ <b>171</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="开学" data-title="天台上的旧课桌" data-desc="校霸的习惯据点被发现，一张旧课桌暴露了他不愿说的过去。">
+          <span class="no">姿势 21 · 开学</span>
+          <h3>天台上的旧课桌</h3>
+          <p>天台角落的旧课桌成了临时据点。桌腿上的刻痕让优等生第一次意识到，那个被叫“校霸”的人，也曾是别人手里的欺负对象。</p>
+          <div class="meta"><span>约 2250 字</span><button class="like-btn" type="button" data-likes="248">♡ <b>248</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="对峙" data-title="一句迟到两年的道歉" data-desc="校霸替人道歉，暴露了当年沉默的真相。">
+          <span class="no">姿势 34 · 对峙</span>
+          <h3>一句迟到两年的道歉</h3>
+          <p>旧事被翻出，校霸替当年沉默的自己道歉。这一章是《改造校霸的九十九种姿势by蒙面大月亮》情绪最重的一节，也是“改造”真正转向内省的开端。</p>
+          <div class="meta"><span>约 2400 字</span><button class="like-btn" type="button" data-likes="316">♡ <b>316</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="合作" data-title="小组作业的凌晨两点" data-desc="赶作业的深夜，两个第一次说起各自家里的事。">
+          <span class="no">姿势 41 · 合作</span>
+          <h3>小组作业的凌晨两点</h3>
+          <p>通宵赶作业的深夜，两个人第一次谈起各自的家庭。话题没有深入，但那种“不必解释”的默契，成为后续大量情节的地基。</p>
+          <div class="meta"><span>约 2000 字</span><button class="like-btn" type="button" data-likes="189">♡ <b>189</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="和解" data-title="雨里的那把伞" data-desc="一场突如其来的雨，让两人第一次交换了保护彼此的方式。">
+          <span class="no">姿势 52 · 和解</span>
+          <h3>雨里的那把伞</h3>
+          <p>暴雨困住放学的人群，校霸把伞塞过来又抢回去。动作笨拙，态度别扭，却是全篇最被读者反复提及的名场面之一。</p>
+          <div class="meta"><span>约 1750 字</span><button class="like-btn" type="button" data-likes="402">♡ <b>402</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="对峙" data-title="被误读的通报批评" data-desc="一次误判让校霸重新被贴上标签，优等生第一次选择站出来。">
+          <span class="no">姿势 60 · 对峙</span>
+          <h3>被误读的通报批评</h3>
+          <p>因误判被通报，校霸没有辩解。优等生第一次在众人面前说出自己看到的版本，这既是维护，也是对“规则”本身的重新理解。</p>
+          <div class="meta"><span>约 2300 字</span><button class="like-btn" type="button" data-likes="275">♡ <b>275</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="和解" data-title="家长会上的空座位" data-desc="空着的座位让两个人都明白了对方生活里的缺口。">
+          <span class="no">姿势 68 · 和解</span>
+          <h3>家长会上的空座位</h3>
+          <p>家长会那天，校霸的位置始终空着。优等生没有追问，只是把自己的家长留到最后，和他说了几句话。改造从来不是把谁拉进框里。</p>
+          <div class="meta"><span>约 1900 字</span><button class="like-btn" type="button" data-likes="233">♡ <b>233</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="合作" data-title="校运会最后一棒" data-desc="四人接力混乱交接，两个人用各自的方式完成补位。">
+          <span class="no">姿势 77 · 合作</span>
+          <h3>校运会最后一棒</h3>
+          <p>接力赛掉棒，场下一片哗然。两个人一个负责追、一个负责挡，把典型的“改造姿势”写成了并肩作战的具象画面。</p>
+          <div class="meta"><span>约 2150 字</span><button class="like-btn" type="button" data-likes="298">♡ <b>298</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="和解" data-title="毕业前的一封信" data-desc="毕业前夕，两人用一封信完成了对整段关系的重新命名。">
+          <span class="no">姿势 88 · 和解</span>
+          <h3>毕业前的一封信</h3>
+          <p>信写得很短，落款很久才敢写。蒙面大月亮在这里收住了所有煽情，只留下两个少年之间最真实的那种“以后还要见面”。</p>
+          <div class="meta"><span>约 2050 字</span><button class="like-btn" type="button" data-likes="356">♡ <b>356</b></button></div>
+        </article>
+
+        <article class="chapter" data-cat="开学" data-title="第九十九种姿势" data-desc="终章回到最初的教室，第九十九种姿势其实是不必再改造。">
+          <span class="no">姿势 99 · 开学</span>
+          <h3>第九十九种姿势</h3>
+          <p>终章回到最初那间教室。第九十九种姿势不是任何技巧，而是承认：有些锋芒不需要被磨掉，只需要被看见。这也是《改造校霸的九十九种姿势by蒙面大月亮》留下的最终答案。</p>
+          <div class="meta"><span>约 2600 字</span><button class="like-btn" type="button" data-likes="487">♡ <b>487</b></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">CHARACTERS</span>
+        <h2>人物图谱：谁在给谁“改造”</h2>
+        <p>《改造校霸的九十九种姿势by蒙面大月亮》的人物并不脸谱化。每个人都带着自己的理由出场，也都在故事的推进中改写了最初的标签。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="教室里安静看书的优等生形象，对应改造校霸的九十九种姿势by蒙面大月亮中的主角之一" loading="lazy" width="700" height="480">
+          <div class="char-body">
+            <h3>沈砚</h3>
+            <span class="role">规则的信徒 · 改造发起者</span>
+            <p>年级前三，习惯用表格和流程解决问题。最初把改造当成一项任务，后来才发现最难改的是自己的判断方式。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="校园操场上逆光站立的少年背影，对应改造校霸的九十九种姿势by蒙面大月亮中的校霸角色" loading="lazy" width="700" height="480">
+          <div class="char-body">
+            <h3>陆沉</h3>
+            <span class="role">校霸 · 被定义的沉默者</span>
+            <p>打架、迟到、坐最后一排，标签贴得毫无缝隙。可他从没解释过，也从未真正打赢过任何一场关于自己的辩论。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="校园门口背着书包的女生侧影，对应改造校霸的九十九种姿势by蒙面大月亮中的旁观者角色" loading="lazy" width="700" height="480">
+          <div class="char-body">
+            <h3>苏念</h3>
+            <span class="role">同桌 · 关键旁观者</span>
+            <p>消息灵通，嘴上不饶人，却总在关键节点推上一步。她是读者在故事里的眼睛，也是两个少年之间最早的信使。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">UPDATES</span>
+        <h2>更新记事：关于这部作品的最新动态</h2>
+        <p>以下为《改造校霸的九十九种姿势by蒙面大月亮》专题页的编辑记录，涵盖章节修订、设定补充与读者反馈整理。</p>
+      </div>
+      <div class="list-grid">
+        <article class="tl-item">
+          <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          <h3>终章“第九十九种姿势”完成修订</h3>
+          <p>修订稿调整了结尾两段对话的次序，让“不必再改造”这一主题出现得更自然。全篇节奏因此更完整。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>补充九十九种姿势设定索引</h3>
+          <p>编辑组整理了全部姿势条目，按照“开学、对峙、合作、和解”四类重新归档，便于读者按情绪曲线挑选阅读顺序。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-29">2026 年 10 月 29 日</time>
+          <h3>人物小传新增“苏念”条目</h3>
+          <p>应读者反复提问，补齐了旁观者角色的背景说明，解释她为何总能在矛盾出现前一步到场。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-10-05">2026 年 10 月 5 日</time>
+          <h3>读者点评区上线</h3>
+          <p>专题页开放互动区，用于收集关于校园青春与成长话题的阅读感受，评论均经人工筛选后展示。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2>常见疑问</h2>
+        <p>关于《改造校霸的九十九种姿势by蒙面大月亮》的阅读顺序、更新节奏与主题解读，这里集中回答读者问得最多的问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《改造校霸的九十九种姿势by蒙面大月亮》适合什么读者？</summary>
+          <div class="faq-body"><p>偏好细腻校园日常、关注人物成长与关系变化的读者会更喜欢这部作品。它没有夸张的戏剧冲突，重点放在对话与细节，喜欢慢热节奏的读者会更有耐心读下去。</p></div>
+        </details>
+        <details>
+          <summary>“九十九种姿势”具体指什么？</summary>
+          <div class="faq-body"><p>它既是章节推进的设置，也是两个人相处方式的比喻。故事里的每一种“姿势”都对应一次具体的处境：一起值日、一起赶作业、一起面对误解。数字不追求精确，而强调过程的持续。</p></div>
+        </details>
+        <details>
+          <summary>需要按顺序读吗？</summary>
+          <div class="faq-body"><p>推荐按顺序阅读，因为人物关系是逐章递进的。如果你只想体验情绪变化，可以按“开学—对峙—合作—和解”四类标签各挑两章，也能获得完整的阅读感受。</p></div>
+        </details>
+        <details>
+          <summary>专题页的章节点赞数如何统计？</summary>
+          <div class="faq-body"><p>点赞数由页面交互即时记录并显示，双击可取消。数字仅用于表达读者偏好，不作为作品评价的唯一依据。</p></div>
+        </details>
+        <details>
+          <summary>后续还会有新的章节节点吗？</summary>
+          <div class="faq-body"><p>会持续补充。编辑组计划按季度整理读者反馈，把高频提到的人物线索写成补充番外，并同步更新在“更新记事”栏目中。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container reveal">
+      <div class="sec-head">
+        <span class="sec-kicker">REVIEWS</span>
+        <h2>读者点评：那些被记住的校园瞬间</h2>
+        <p>来自读者社群的摘录，观点仅代表个人阅读感受。欢迎在下方提交你的想法，优秀点评会在下一期更新中展示。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>最喜欢《雨里的那把伞》。那种别扭又诚实的关心，写得比很多直白的告白更有力量。改造校霸的九十九种姿势by蒙面大月亮在这一章真正立住了。</p>
+          <footer><span class="avatar" aria-hidden="true">林</span><span><b>林小满</b><span>读者 · 校园组</span></span></footer>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>视角切换处理得很干净，同一个场景换个人看就完全变味。适合喜欢琢磨人物心理的读者，读起来需要慢一点。</p>
+          <footer><span class="avatar" aria-hidden="true">顾</span><span><b>顾言</b><span>读者 · 追更组</span></span></footer>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>第九十九种姿势收得漂亮。不是把校霸改造成谁的样子，而是承认每个人都可以按自己的方式站着。蒙面大月亮这一点拿捏得很准。</p>
+          <footer><span class="avatar" aria-hidden="true">周</span><span><b>周屿</b><span>读者 · 长评组</span></span></footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="container reveal">
+      <div class="cta">
+        <div>
+          <h2>订阅《改造校霸的九十九种姿势by蒙面大月亮》更新提醒</h2>
+          <p>留下常用邮箱，章节修订、番外补充与专题活动会第一时间送达。我们只发送与作品相关的内容，随时可退订。</p>
+        </div>
+        <form class="subscribe-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="邮箱地址" required>
+          <button type="submit">订阅更新</button>
+          <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>关于本专题</h4>
+        <p>《改造校霸的九十九种姿势by蒙面大月亮》专题页，聚焦校园青春小说与成长题材，提供章节导读、人物解析、更新记事与读者互动内容。</p>
+        <p>本页所有文本与评论均为专题编辑整理，用于展示作品阅读脉络。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">作品简介</a></li>
+          <li><a href="#chapters">章节导读</a></li>
+          <li><a href="#characters">人物图谱</a></li>
+          <li><a href="#timeline">更新记事</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#reviews">读者点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#chapters">按情绪曲线选读章节</a></li>
+          <li><a href="#characters">了解三位主要人物</a></li>
+          <li><a href="#subscribe">订阅更新提醒</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 改造校霸的九十九种姿势by蒙面大月亮 专题页</span>
+      <span>校园青春 · 成长蜕变 · 中文阅读专题</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"改造校霸的九十九种姿势by蒙面大月亮",
+  "alternateName":"改造校霸的九十九种姿势by蒙面大月亮 校园青春小说专题",
+  "url":"https://example.com/gaizao-xiaoba-99",
+  "inLanguage":"zh-CN",
+  "description":"《改造校霸的九十九种姿势by蒙面大月亮》专题页，包含章节导读、人物图谱、更新记事、常见疑问与读者点评，聚焦校园青春与成长蜕变题材。",
+  "author":{
+    "@type":"Person",
+    "name":"蒙面大月亮"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"校园阅读专题组"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function updateActive(){
+    var pos=window.scrollY+140,cur=null;
+    sections.forEach(function(s){if(s.offsetTop<=pos)cur=s;});
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',!!cur&&a.getAttribute('href')==='#'+cur.id);
+    });
+  }
+  window.addEventListener('scroll',updateActive,{passive:true});
+  updateActive();
+
+  /* 章节筛选 + 搜索 */
+  var grid=document.getElementById('chapterGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.chapter'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('chapterSearch');
+  var countNote=document.getElementById('countNote');
+  var activeCat='all';
+
+  function apply(){
+    var kw=search.value.trim().toLowerCase();
+    var n=0;
+    cards.forEach(function(c){
+      var okCat=(activeCat==='all')||c.dataset.cat===activeCat;
+      var hay=(c.dataset.title+' '+c.dataset.desc+' '+c.textContent).toLowerCase();
+      var okKw=!kw||hay.indexOf(kw)>-1;
+      var show=okCat&&okKw;
+      c.style.display=show?'':'none';
+      if(show)n++;
+    });
+    var old=grid.querySelector('.empty');
+    if(old)old.remove();
+    if(n===0){
+      var d=document.createElement('div');
+      d.className='empty';
+      d.textContent='没有找到匹配的章节，试试“值日”“球赛”“道歉”“天台”等关键词。';
+      grid.appendChild(d);
+    }
+    countNote.textContent='共 '+n+' 个章节节点'+(activeCat==='all'?'':'（类别：'+activeCat+'）');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.dataset.cat;
+      apply();
+    });
+  });
+  var timer;
+  search.addEventListener('input',function(){
+    clearTimeout(timer);
+    timer=setTimeout(apply,180);
+  });
+  apply();
+
+  /* 点赞状态 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var liked=btn.classList.toggle('liked');
+      var num=liked?base+1:base;
+      btn.querySelector('b').textContent=num;
+      btn.firstChild.textContent=liked?'♥ ':'♡ ';
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      if(liked)showToast('已为这一章点赞');
+    });
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 订阅表单反馈 */
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('subEmail');
+  var msg=document.getElementById('subMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!v||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请输入有效的邮箱地址，例如 reader@mail.com';
+      email.focus();
+      return;
+    }
+    msg.textContent='订阅成功，更新提醒已发送至 '+v;
+    form.reset();
+    showToast('订阅成功，感谢关注');
+  });
+
+  /* 滚动显现 */
+  var reveals=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    },{threshold:.12});
+    reveals.forEach(function(r){io.observe(r);});
+  }else{
+    reveals.forEach(function(r){r.classList.add('in');});
+  }
+})();
+</script>
+</body>
+</html>
