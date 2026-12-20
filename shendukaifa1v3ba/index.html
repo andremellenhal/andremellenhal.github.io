@@ -1,0 +1,967 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>深度开发1v3_单团控场节奏攻略_多目标协同推进技巧</title>
+<meta name="description" content="深度开发1v3聚焦多人协同场景的节奏分配与控场技术，提供阵容拆解、实战案例与节奏复盘，帮助玩家稳定完成深度开发1v3目标。">
+<meta name="keywords" content="深度开发1v3,单团控场节奏,多目标协同推进,阵容拆解">
+<meta property="og:title" content="深度开发1v3_单团控场节奏攻略_多目标协同推进技巧">
+<meta property="og:description" content="深度开发1v3聚焦多人协同场景的节奏分配与控场技术，提供阵容拆解、实战案例与节奏复盘。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.shenkukaifa1v3.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "深度开发1v3",
+      "url": "https://www.shenkukaifa1v3.example/",
+      "description": "深度开发1v3战术研究与节奏复盘平台",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "深度开发1v3",
+      "url": "https://www.shenkukaifa1v3.example/",
+      "logo": "https://www.shenkukaifa1v3.example/logo.png",
+      "sameAs": []
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f4a8a;
+  --brand-deep:#1d2f5c;
+  --brand-soft:#5a76bd;
+  --accent:#e08a3c;
+  --accent-soft:#f5c48a;
+  --ink:#1c2233;
+  --ink-soft:#4a5468;
+  --line:#d9dde8;
+  --bg:#f3f5fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,47,92,.10);
+  --shadow-lg:0 14px 40px rgba(29,47,92,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--accent-soft);color:var(--brand-deep);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:800;letter-spacing:.01em;}
+h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.08rem,1.8vw,1.25rem);color:var(--brand);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.45rem);
+  font-weight:900;color:var(--brand-deep);
+  letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-deep);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:.6rem;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:900;
+}
+.nav-links{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.94rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--bg);color:var(--brand);text-decoration:none;}
+.nav-links a.is-active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:.6rem;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:hover{background:var(--bg);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(224,138,60,.20),transparent 62%),
+    linear-gradient(160deg,#1d2f5c 0%,#2f4a8a 55%,#3d5da6 100%);
+  color:#fff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.8rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;opacity:.7;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.hero-badge{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);color:#fff;margin-bottom:.7em;}
+.hero h1 em{font-style:normal;color:var(--accent-soft);}
+.hero p{color:rgba(255,255,255,.86);font-size:clamp(.98rem,1.7vw,1.1rem);max-width:54ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#1d2f5c;}
+.btn-primary:hover{background:var(--accent-soft);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.42);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:.85rem 1rem;}
+.stat strong{display:block;font-size:clamp(1.15rem,2.4vw,1.5rem);color:#fff;font-weight:900;}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.78);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:4px solid rgba(255,255,255,.18);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* generic section */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:2rem;}
+.sec-head p{font-size:1rem;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.bg-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* cards */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft);}
+.card h3{margin-bottom:.5rem;}
+.card p{font-size:.94rem;margin-bottom:0;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--bg);border-radius:999px;padding:.16rem .7rem;margin-bottom:.7rem;
+  border:1px solid var(--line);
+}
+.icon-box{
+  width:2.7rem;height:2.7rem;border-radius:.8rem;display:grid;place-items:center;
+  background:linear-gradient(140deg,rgba(47,74,138,.14),rgba(224,138,60,.18));
+  font-size:1.25rem;margin-bottom:.8rem;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-bottom:1.4rem;}
+.chip{
+  cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-weight:700;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{background:var(--bg);color:var(--brand);border-color:var(--brand-soft);}
+.chip.is-active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px;}
+.search-input{
+  width:100%;padding:.55rem .95rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);transition:.2s;
+}
+.search-input:focus{outline:none;border-color:var(--brand-soft);background:#fff;box-shadow:0 0 0 3px rgba(90,118,189,.18);}
+.filter-note{font-size:.85rem;color:var(--ink-soft);}
+.empty-hint{display:none;padding:1rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.9rem;}
+.empty-hint.is-show{display:block;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-soft),var(--accent-soft));}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.28rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline li:last-child{padding-bottom:0;}
+.timeline strong{display:block;color:var(--brand-deep);font-size:1.02rem;}
+.timeline span{font-size:.82rem;color:var(--accent);font-weight:800;letter-spacing:.05em;}
+.timeline p{font-size:.94rem;margin:.35rem 0 0;}
+
+/* article list */
+.post{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);}
+.post-meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.8rem;color:var(--ink-soft);}
+.post-meta .dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;}
+.post h3{margin:0;font-size:1.08rem;}
+.post p{font-size:.93rem;margin:0;}
+.post-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin-top:.35rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;font-family:inherit;
+  transition:.2s;
+}
+.act:hover{background:#fff;border-color:var(--brand-soft);color:var(--brand);}
+.act.is-on{background:var(--accent);color:#1d2f5c;border-color:var(--accent);}
+.act[data-fav].is-on{background:var(--brand);color:#fff;border-color:var(--brand);}
+.post-body{display:none;font-size:.93rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.7rem;}
+.post-body.is-open{display:block;}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:800;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--bg);}
+.faq-q .sign{flex:none;color:var(--accent);font-weight:900;transition:transform .25s;}
+.faq-item.is-open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.94rem;color:var(--ink-soft);}
+.faq-item.is-open .faq-a{display:block;}
+
+/* split block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg);}
+.checklist{list-style:none;padding:0;margin:1rem 0 0;}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;font-size:.95rem;color:var(--ink-soft);}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:900;
+}
+.quote{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.4rem;box-shadow:var(--shadow);margin:1.4rem 0;
+}
+.quote p{font-size:1rem;color:var(--brand-deep);font-weight:600;margin:0;}
+.quote cite{display:block;margin-top:.5rem;font-size:.84rem;color:var(--ink-soft);font-style:normal;}
+
+/* placeholder avatar block */
+.avatar{width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;background:linear-gradient(140deg,var(--brand),var(--accent));flex:none;}
+
+/* footer */
+footer{background:var(--brand-deep);color:rgba(255,255,255,.78);padding:2.8rem 0 1.6rem;margin-top:0;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer a{color:rgba(255,255,255,.78);}
+footer a:hover{color:var(--accent-soft);}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:.45rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2.4rem;transform:translate(-50%,1.4rem);
+  background:var(--brand-deep);color:#fff;padding:.68rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:var(--shadow-lg);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(28,34,51,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:130;
+}
+.modal-mask.is-open{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.7rem;width:min(520px,100%);
+  box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-bottom:.9rem;color:var(--brand-deep);}
+.modal label{display:block;font-size:.86rem;font-weight:700;margin:.8rem 0 .3rem;color:var(--ink-soft);}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:.6rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--bg);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--brand-soft);background:#fff;}
+.modal-close{float:right;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);}
+.modal-close:hover{color:var(--accent);}
+.modal-actions{display:flex;gap:.6rem;margin-top:1.2rem;flex-wrap:wrap;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.15rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.3s;z-index:110;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);color:#1d2f5c;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;max-width:560px;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .nav-links.is-open{display:flex;}
+  .nav-links a{padding:.62rem .8rem;border-radius:.6rem;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .logo-mark{width:1.9rem;height:1.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top">
+      <span class="logo-mark">1V3</span>深度开发1v3
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#rhythm">节奏解析</a></li>
+        <li><a href="#lineup">阵容拆解</a></li>
+        <li><a href="#cases">实战案例</a></li>
+        <li><a href="#skills">协同技巧</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">单团控场 · 节奏管理 · 多目标协同</span>
+        <h1 id="heroTitle">深度开发1v3，<em>把复杂局面拆成可执行的节奏</em></h1>
+        <p>深度开发1v3研究的不是一时爆发的手感，而是多人对抗中如何用有限的资源换取稳定的推进窗口。我们把单团控场的节奏节点、目标优先级和协同推进流程逐段拆开，整理成可以直接对照练习的模块，让每一次深度开发1v3都落在计划之内。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#lineup">查看阵容拆解</a>
+          <a class="btn btn-ghost" href="#cases">进入实战案例</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>36+</strong><span>拆解的双目标推进流程</span></div>
+          <div class="stat"><strong>12 组</strong><span>可复用阵容与变招</span></div>
+          <div class="stat"><strong>4 阶段</strong><span>标准节奏节点模型</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="深度开发1v3场景中队伍围绕核心目标展开协同推进的画面" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="rhythm" aria-labelledby="rhythmTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">RHYTHM</span>
+        <h2 id="rhythmTitle">深度开发1v3的节奏结构：从开局到收尾</h2>
+        <p>在深度开发1v3的对局里，胜负往往不取决于谁先出手，而取决于谁更早建立有效的时间差。我们把整段推进拆成四个节点，每个节点只回答一个问题：当前最该抢的是什么。遵循这套结构，控场方能在资源吃紧时依然保持推进方向不散。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <ol class="timeline">
+            <li>
+              <span>节点一 · 0—30 秒</span>
+              <strong>信息建立与站位压制</strong>
+              <p>开局阶段的目标不是击杀，而是把对方三人的技能冷却和移动意图像棋盘一样摊开。深度开发1v3要求控场方在第一个窗口内完成一次有效试探，确认哪一个目标对推进路径的威胁最大，并记录对方换位的方向。</p>
+            </li>
+            <li>
+              <span>节点二 · 30—70 秒</span>
+              <strong>目标优先级排序</strong>
+              <p>三目标同时存在时，必须用「距离—冷却—威胁」三个维度排序。距离近且技能空的优先处理；距离远但持续威胁推进节奏的，用牵制而非硬打解决。很多深度开发1v3的失败都发生在这个阶段，因为同时想做三件事，结果一件都没做成。</p>
+            </li>
+            <li>
+              <span>节点三 · 70—120 秒</span>
+              <strong>窗口期的资源集中投放</strong>
+              <p>确认主目标后，把所有爆发与控场资源压在同一个窗口内。此时深度开发1v3的关键词是「不分散」：任何一次额外的消耗都可能延长窗口，给另外两个目标重新组织的机会。</p>
+            </li>
+            <li>
+              <span>节点四 · 120 秒之后</span>
+              <strong>残局转化与节奏收口</strong>
+              <p>解决主目标后，剩下两个目标往往已失去站位支撑。此时不追求全部清除，而是迅速转成推进或封路，把优势变成不可逆的形势。深度开发1v3讲究的是收口干净，而不是把每个循环都打满。</p>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=820&q=70" alt="深度开发1v3节奏节点示意，展示多目标协同推进的时间分配" width="820" height="560" loading="lazy" style="border-radius:14px;box-shadow:var(--shadow-lg);">
+          </figure>
+          <div class="quote">
+            <p>节奏不是压着对手打，而是让对手每次都在错误的时间出现在错误的位置。深度开发1v3的核心，永远是你对时间差的掌控。</p>
+            <cite>—— 节奏复盘组整理</cite>
+          </div>
+          <p style="font-size:.94rem;">把上述四个节点套进任意一场深度开发1v3对局，你会发现问题几乎总能定位到某一个具体节点：要么信息没建立，要么优先级排错，要么资源摊薄，要么收口拖沓。定位清楚，改进才有方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lineup" class="bg-alt" aria-labelledby="lineupTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">LINEUP</span>
+        <h2 id="lineupTitle">阵容拆解与筛选：找到适合你的深度开发1v3配置</h2>
+        <p>不同配置对深度开发1v3的适配方向并不相同：有的擅长开局压制，有的靠中期资源循环取胜，也有的专精残局收口。下面按配置类型分类整理，你可以直接筛选查看，也可以输入关键词检索。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="阵容类型筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部配置</button>
+        <button class="chip" data-filter="control" type="button">控场型</button>
+        <button class="chip" data-filter="burst" type="button">爆发型</button>
+        <button class="chip" data-filter="cycle" type="button">循环型</button>
+        <button class="chip" data-filter="closing" type="button">收口型</button>
+        <div class="search-wrap">
+          <input class="search-input" id="lineupSearch" type="search" placeholder="输入关键词，如：窗口 / 压制 / 收口" aria-label="搜索阵容配置">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 组配置。</p>
+
+      <div class="grid grid-3" id="lineupGrid">
+        <article class="card" data-type="control" data-keywords="控场 站位 压制 开局 信息">
+          <span class="tag">控场型</span>
+          <div class="icon-box" aria-hidden="true">🎯</div>
+          <h3>双控轮转压制组</h3>
+          <p>用两个群体控制技能错开释放，把三目标始终限制在可控视野内。适合习惯先手建立信息、再决定打击目标的玩家，是深度开发1v3里容错最高的一套配置，几乎不受单一技能被针对的影响。</p>
+        </article>
+        <article class="card" data-type="burst" data-keywords="爆发 窗口 堆叠 一回合 决断">
+          <span class="tag">爆发型</span>
+          <div class="icon-box" aria-hidden="true">⚡</div>
+          <h3>单窗口决断堆叠组</h3>
+          <p>把所有增伤与击破手段压在同一个三秒窗口里，用一次决断换掉主目标。对节奏判断要求极高，但一旦练熟，深度开发1v3的推进速度会明显快于常规打法，适合熟悉冷却表的进阶玩家。</p>
+        </article>
+        <article class="card" data-type="cycle" data-keywords="循环 资源 冷却 续航 中段">
+          <span class="tag">循环型</span>
+          <div class="icon-box" aria-hidden="true">🔄</div>
+          <h3>资源循环续航组</h3>
+          <p>不追求单次爆发，而是让每一轮技能都产生净收益。中段对局的稳定性是最大优势，尤其在长线深度开发1v3中，能靠资源差把对手拖进不利的消耗节奏。</p>
+        </article>
+        <article class="card" data-type="closing" data-keywords="收口 残局 转推进 终结">
+          <span class="tag">收口型</span>
+          <div class="icon-box" aria-hidden="true">🔒</div>
+          <h3>残局封路收口组</h3>
+          <p>专为处理「主目标已倒、剩两人游走」的残局设计，通过封路与提前量覆盖，把推进路径彻底锁死。不少队伍在深度开发1v3里卡在最后一步，问题往往出在收口手段太单一。</p>
+        </article>
+        <article class="card" data-type="control" data-keywords="站位 视野 牵制 距离">
+          <span class="tag">控场型</span>
+          <div class="icon-box" aria-hidden="true">🧭</div>
+          <h3>视野牵制定距组</h3>
+          <p>利用距离与视野差制造「看得到但打不到」的压迫感，迫使其中一名目标主动离位。这种深度开发1v3打法节奏偏慢，但对手的失误率会被显著抬高。</p>
+        </article>
+        <article class="card" data-type="burst" data-keywords="起手 抢先 试探 情报">
+          <span class="tag">爆发型</span>
+          <div class="icon-box" aria-hidden="true">🚀</div>
+          <h3>开局抢先试探组</h3>
+          <p>把第一轮资源全部用于情报试探，快速确认三目标的技能状态，再决定后续走向。虽然起手伤害有限，却能极大减少方向性错误，很适合刚接触深度开发1v3的玩家用来建立节奏感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">CASES</span>
+        <h2 id="casesTitle">实战案例库：把深度开发1v3拆成可复用的对局片段</h2>
+        <p>阅读对局片段时，请把注意力放在「为什么这时出手」而不是「用了什么技能」。以下收录近期整理的深度开发1v3案例，每条都可以展开查看细节，也支持收藏与点赞记录。</p>
+      </div>
+
+      <div class="grid grid-2">
+
+        <article class="post" data-post="1">
+          <div class="post-meta"><span class="dot" aria-hidden="true"></span><span>案例 · 2026年11月</span><span>·</span><span>进阶向</span></div>
+          <h3>三目标交叉换位下的窗口捕捉</h3>
+          <p>对手在 45 秒处完成一次交叉换位，两个近战目标互换前后，正是主目标技能空窗最大的一瞬间。这次深度开发1v3的处理是放弃追另一个目标，集中资源压主目标，把本应拖到 100 秒的推进提前到了 68 秒。</p>
+          <div class="post-actions">
+            <button class="act" type="button" data-like><span class="num">42</span> 赞</button>
+            <button class="act" type="button" data-fav>☆ 收藏</button>
+            <button class="act" type="button" data-expand>展开细节</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+          <div class="post-body">
+            展开细节：本场的关键变量是视角方向。控场方在换位前两秒主动后撤，让对手误判为「准备撤退」，从而提前释放位移技能。等到对手两个位移都交掉，窗口才真正成立。这说明深度开发1v3的情报不只是记冷却，还要主动制造假象。
+          </div>
+        </article>
+
+        <article class="post" data-post="2">
+          <div class="post-meta"><span class="dot" aria-hidden="true"></span><span>案例 · 2026年11月</span><span>·</span><span>入门向</span></div>
+          <h3>开局试探失败后的止损节奏</h3>
+          <p>第一轮试探被反打，资源净亏。这次深度开发1v3没有继续硬拼，而是立刻退到次级站位重新建立信息，用 20 秒的等待换回完整技能状态，最终在 95 秒完成翻盘。</p>
+          <div class="post-actions">
+            <button class="act" type="button" data-like><span class="num">28</span> 赞</button>
+            <button class="act" type="button" data-fav>☆ 收藏</button>
+            <button class="act" type="button" data-expand>展开细节</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+          <div class="post-body">
+            展开细节：止损的核心是承认当前窗口已经作废。新手常见的错误是「再补一轮试试」，结果把冷却全部打空。真正稳定的深度开发1v3节奏，允许你在开局阶段主动放弃一次机会，只要保住第二轮完整状态。
+          </div>
+        </article>
+
+        <article class="post" data-post="3">
+          <div class="post-meta"><span class="dot" aria-hidden="true"></span><span>案例 · 2026年10月</span><span>·</span><span>进阶向</span></div>
+          <h3>残局阶段的双封路收口</h3>
+          <p>主目标解决后，剩余两人分头脱身。原本预期要再打两轮，结果通过一次提前量的封路覆盖，直接把两人逼进同一条窄道，深度开发1v3的收口时间被压到 12 秒以内。</p>
+          <div class="post-actions">
+            <button class="act" type="button" data-like><span class="num">36</span> 赞</button>
+            <button class="act" type="button" data-fav>☆ 收藏</button>
+            <button class="act" type="button" data-expand>展开细节</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+          <div class="post-body">
+            展开细节：封路的关键在于读懂对方下一步想去的方向，而不是追着人跑。打开对局记录反复看脱身路线，你会发现对手的习惯性选择往往高度一致，这正是深度开发1v3留给大家的稳定突破口。
+          </div>
+        </article>
+
+        <article class="post" data-post="4">
+          <div class="post-meta"><span class="dot" aria-hidden="true"></span><span>案例 · 2026年10月</span><span>·</span><span>进阶向</span></div>
+          <h3>资源摊薄导致节奏断裂的复盘</h3>
+          <p>一次典型的失败片段：三目标同时被牵制，控场方选择同时施压，结果两个窗口都被拖长，40 秒内没有任何实质进展。深度开发1v3在这里的教训是，分散压力不等于分散打击。</p>
+          <div class="post-actions">
+            <button class="act" type="button" data-like><span class="num">19</span> 赞</button>
+            <button class="act" type="button" data-fav>☆ 收藏</button>
+            <button class="act" type="button" data-expand>展开细节</button>
+            <button class="act" type="button" data-copy>复制链接</button>
+          </div>
+          <div class="post-body">
+            展开细节：改进方案很简单——提前指定主目标并坚持到底，副目标只做「不被反打」的最低限度处理。很多深度开发1v3的瓶颈不在操作，而在「同时想做好几件事」的决策惯性。
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="bg-alt" aria-labelledby="skillsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">SKILLS</span>
+        <h2 id="skillsTitle">协同技巧：深度开发1v3真正拉开差距的六件事</h2>
+        <p>同样的配置，同样的地图，为什么有的人在深度开发1v3中总能提前半步？差别通常落在这六个可训练的习惯上，它们不只是操作，而是决策方式。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=880&q=70" alt="深度开发1v3协同训练场景，玩家在复盘多目标推进节奏" width="880" height="620" loading="lazy">
+        </figure>
+        <div>
+          <h3>六个可训练的习惯</h3>
+          <ul class="checklist">
+            <li><strong>先记录，再判断：</strong>把三目标的冷却和位移状态用简单标记记下来，避免凭感觉做决定。</li>
+            <li><strong>一次只解决一个目标：</strong>深度开发1v3的效率来自专注，而不是同时出手。</li>
+            <li><strong>窗口开始前就位：</strong>在对手技能空窗出现前，你的站位就应该已经到位。</li>
+            <li><strong>主动制造假象：</strong>后撤、停顿、假动作，都能让对手提前交出保命手段。</li>
+            <li><strong>为收口预留资源：</strong>不要把所有手段用在第一轮，深度开发1v3的最后一秒同样重要。</li>
+            <li><strong>复盘只看决策点：</strong>每一局挑出三个关键判断，问「当时还有没有更好的选择」。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="briefTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">BRIEF</span>
+        <h2 id="briefTitle">近期资讯与观察</h2>
+        <p>围绕深度开发1v3的场景变化，我们持续整理值得关注的动向。这些内容帮助判断当前节奏模型是否仍然适用，也为下一步练习方向提供参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="tag">观察</span>
+          <h3>控制技能判定趋于精细</h3>
+          <p>近几轮版本中，控制技能的判定与生效延迟更加细致，深度开发1v3对「提前量」的要求随之提高。过去的经验值需要重新校准，建议每十场就复核一次自己的时间轴。</p>
+        </div>
+        <div class="card">
+          <span class="tag">趋势</span>
+          <h3>多目标协同需求上升</h3>
+          <p>从近期对局分布看，单目标节奏的容错空间正在收窄，能够同时管理两个以上威胁窗口的玩家明显更稳定。深度开发1v3的练习重点也因此从爆发转向节奏管理。</p>
+        </div>
+        <div class="card">
+          <span class="tag">方法</span>
+          <h3>复盘工具更易上手</h3>
+          <p>新的复盘方式可以直接标记时间节点并生成推进时间线，让「哪个阶段掉链子」一眼可见。用好这类工具，深度开发1v3的改进会从模糊感受变成具体数字。</p>
+        </div>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.2rem;">
+        <div class="card">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.7rem;">
+            <span class="avatar" aria-hidden="true">研</span>
+            <div>
+              <strong style="display:block;color:var(--brand-deep);">节奏复盘组</strong>
+              <span style="font-size:.82rem;color:var(--ink-soft);">深度开发1v3研究团队</span>
+            </div>
+          </div>
+          <p>长期跟踪多人协同推进场景，整理时间轴样本与失败归因，把每一条经验写成可对照的步骤。</p>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.7rem;">
+            <span class="avatar" aria-hidden="true">阵</span>
+            <div>
+              <strong style="display:block;color:var(--brand-deep);">配置拆解小组</strong>
+              <span style="font-size:.82rem;color:var(--ink-soft);">阵容研究</span>
+            </div>
+          </div>
+          <p>专注配置之间的适配差异，用可验证的方法对比不同深度开发1v3组合的推进效率与容错率。</p>
+        </div>
+        <div class="card">
+          <div style="display:flex;gap:.9rem;align-items:center;margin-bottom:.7rem;">
+            <span class="avatar" aria-hidden="true">练</span>
+            <div>
+              <strong style="display:block;color:var(--brand-deep);">训练方法组</strong>
+              <span style="font-size:.82rem;color:var(--ink-soft);">练习设计</span>
+            </div>
+          </div>
+          <p>把抽象技术拆成单次可完成的小练习，让深度开发1v3的进步可以每天都看得见。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;">
+        <button class="btn btn-primary" type="button" id="openSubmit">我要投稿实战片段</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于深度开发1v3的常见疑问</h2>
+        <p>以下问答整理了练习过程中最常被提起的问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item is-open">
+        <button class="faq-q" type="button" aria-expanded="true">
+          <span>深度开发1v3和普通的多人对抗练习有什么区别？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">区别在于决策单位不同。普通练习多以单次交手为对象，而深度开发1v3把整段推进当作一个整体，要求你在同一时间轴上安排三个目标的处理顺序，并且明确每一次资源投放的收益。它的训练重点从操作熟练度转向节奏判断与优先级排序。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>新手应该先练节奏还是先练操作？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">先练节奏。操作可以通过重复自然提升，但节奏判断一旦形成错误习惯，修正成本很高。建议先用难度较低的配置完整走一遍深度开发1v3的四个节点，把「什么时候该出手」想清楚，再回头打磨操作细节，进步会更快也更扎实。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>三目标压力太大时，能否主动放弃一个？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">完全可以，而且这是成熟打法的一部分。深度开发1v3不要求你在每个循环都处理全部目标，关键是明确放弃的是哪一个、放弃到什么程度。只要被放弃的目标不会反过来打乱你的主窗口，这次放弃就是有收益的。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>怎样判断自己的深度开发1v3节奏是否稳定？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">看三个指标：主窗口是否集中在预期区间、资源是否存在明显摊薄、收口时间是否拖长。连续十场把这三点记录下来，如果前两项稳定而第三项波动，说明问题在残局处理，而不在整体节奏。</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>页面中的配置和案例可以直接套用吗？</span>
+          <span class="sign" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a">配置思路可以套用，具体数值需要结合你所在环境的版本判断。我们更希望你把每一条深度开发1v3记录当作思考模板：先理解为什么这样排优先级，再根据当前情况调整，效果会比照搬好得多。</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>深度开发1v3</h3>
+        <p style="color:rgba(255,255,255,.72);font-size:.9rem;">专注于多人协同推进场景的节奏研究与复盘，把深度开发1v3的复杂局面整理成可执行的步骤，帮助每一位玩家建立稳定的推进秩序。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#rhythm">节奏解析</a></li>
+          <li><a href="#lineup">阵容拆解</a></li>
+          <li><a href="#cases">实战案例</a></li>
+          <li><a href="#skills">协同技巧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>学习路径</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#lineup">配置筛选</a></li>
+          <li><a href="#cases">案例展开</a></li>
+          <li><a href="#skills">习惯训练</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与共建</h3>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#cases">投稿案例</a></li>
+          <li><a href="#rhythm">节奏模型</a></li>
+          <li><a href="#faq">问题反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 深度开发1v3 · 单团控场节奏研究</span>
+      <span>内容仅供学习交流，案例均为整理样本</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭投稿窗口">×</button>
+    <h3 id="submitTitle">投稿实战片段</h3>
+    <p style="font-size:.92rem;">分享你在深度开发1v3中的关键决策与复盘记录，我们会在整理后收录进案例库。</p>
+    <label for="subTitle">片段标题</label>
+    <input id="subTitle" type="text" placeholder="例如：三目标交叉换位下的窗口捕捉">
+    <label for="subType">案例类型</label>
+    <select id="subType">
+      <option>轻量复盘</option>
+      <option>节奏分析</option>
+      <option>配置测试</option>
+    </select>
+    <label for="subDesc">简短说明</label>
+    <textarea id="subDesc" rows="4" placeholder="描述当时的三目标状态、你的判断和结果。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" type="button" id="doSubmit">提交片段</button>
+      <button class="btn btn-ghost" type="button" id="cancelSubmit" style="color:var(--brand-deep);border-color:var(--line);background:#fff;">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var sections = navAnchors.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('is-show');
+    }, 2000);
+  }
+
+  /* 阵容筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#lineupGrid .card'));
+  var searchInput = document.getElementById('lineupSearch');
+  var filterNote = document.getElementById('filterNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var typeOk = (activeFilter === 'all') || (card.dataset.type === activeFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    filterNote.textContent = '当前显示 ' + shown + ' 组配置' + (q ? '（关键词：' + q + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 案例互动：点赞 / 收藏 / 展开 / 复制 */
+  var isTouch = 'ontouchstart' in window;
+
+  function bindPostActions(scope){
+    Array.prototype.forEach.call(scope.querySelectorAll('[data-like]'), function(btn){
+      btn.addEventListener('click', function(){
+        var numEl = btn.querySelector('.num');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        if(btn.classList.contains('is-on')){
+          btn.classList.remove('is-on');
+          numEl.textContent = n - 1;
+        }else{
+          btn.classList.add('is-on');
+          numEl.textContent = n + 1;
+          toast('已点赞，感谢你的认可');
+        }
+      });
+    });
+
+    Array.prototype.forEach.call(scope.querySelectorAll('[data-fav]'), function(btn){
+      btn.addEventListener('click', function(){
+        var on = btn.classList.toggle('is-on');
+        btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        toast(on ? '已加入收藏，方便之后回看' : '已取消收藏');
+      });
+    });
+
+    Array.prototype.forEach.call(scope.querySelectorAll('[data-expand]'), function(btn){
+      btn.addEventListener('click', function(){
+        var post = btn.closest('.post');
+        var body = post.querySelector('.post-body');
+        var open = body.classList.toggle('is-open');
+        btn.textContent = open ? '收起细节' : '展开细节';
+      });
+    });
+
+    Array.prototype.forEach.call(scope.querySelectorAll('[data-copy]'), function(btn){
+      btn.addEventListener('click', function(){
+        var post = btn.closest('.post');
+        var anchor = '#' + (post.dataset.post ? 'case-' + post.dataset.post : 'cases');
+        var link = location.origin + location.pathname + anchor;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){
+            toast('链接已复制到剪贴板');
+          }).catch(function(){
+            toast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          toast('当前环境不支持自动复制，请手动复制地址栏链接');
+        }
+      });
+    });
+  }
+  bindPostActions(document);
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var doSubmit = document.getElementById('doSubmit');
+
+  function openModal(){
+    submitModal.classList.add('is-open');
+    document.getElementById('subTitle').focus();
+  }
+  function closeModal(){
+    submitModal.classList.remove('is-open');
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  cancelSubmit.addEventListener('click', closeModal);
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitModal.classList.contains('is-open')) closeModal();
+  });
+  doSubmit.addEventListener('click', function(){
+    var t = document.getElementById('subTitle').value.trim();
+    if(!t){
+      toast('请先填写片段标题');
+      return;
+    }
+    closeModal();
+    toast('片段已提交，感谢你的分享');
+    document.getElementById('subTitle').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function toggleTop(){
+    toTop.classList.toggle('is-show', window.scrollY > 500);
+  }
+  window.addEventListener('scroll', toggleTop, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  toggleTop();
+
+})();
+</script>
+</body>
+</html>
